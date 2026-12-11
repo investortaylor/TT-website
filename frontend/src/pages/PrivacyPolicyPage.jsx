@@ -81,9 +81,14 @@ export default function PrivacyPolicyPage() {
         not sent to analytics providers.
       </p>
       <p>
-        If you turn off location services, browsing still works, but in-person
-        meetups that require proximity checks may not be able to complete, and
-        your presence at a meetup may not be recorded.
+        Location sharing is required to complete a meetup through the App.
+        Purchase and Cancel only become available once both parties are sharing
+        their location and are within 130 feet of the meeting spot, and Report
+        Issue requires your own location to confirm you have arrived. If you
+        turn off location services, browsing still works, but you will not be
+        able to complete a meetup in the App and your presence at the meetup
+        will not be recorded. If a meetup cannot be completed, the cancellation
+        and no-show rules in our Terms of Service apply.
       </p>
       <h3>2.2.4 Frozen Meetup Chat Record</h3>
       <p>
@@ -262,8 +267,9 @@ export default function PrivacyPolicyPage() {
       <h3>7.4 Location Services</h3>
       <p>
         You can disable location services, or background location only, through
-        your device settings. Note that this may limit certain App
-        functionality, including proximity checks at meetups (see Section 2.2).
+        your device settings. Turning off location services prevents you from
+        completing meetups in the App (see Section 2.2.3). Turning off only
+        background location means the App must stay open during the meetup.
       </p>
 
       <h2>8. Children&rsquo;s Privacy</h2>
