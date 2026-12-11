@@ -100,3 +100,8 @@ Build a landing/marketing page for TruTown Marketplace mobile app. Highlights ap
 - FAQ: ghosting, seller flakes, no-show breakdown (neither shows 10% each; 48h unclosed rule), platform fee (8.9%, 1.8% real estate coming soon) updated; NEW FAQ "What if we meet but nobody taps Purchase, Cancel, or Report?" placed after no-show question.
 - No-show table: 4-scenario version was tried then REVERTED per user; table is back to original 2 columns (Buyer/Seller no-shows) x 2 rows.
 - Wallet example: $11.34 now in Available Balance (highlighted), Compensation Awaiting $0.00, Net Balance $11.34.
+
+## Sep 2026 — Legal pages refresh
+- /terms and /privacy replaced verbatim with exports from the main app (trutown-escrow /api/legal-exports/*.html)
+- Last updated: "December 2026" (per user); operator line "2N Capital Ventures LLC"; contact email kept as legal@trutown.market (per user)
+- LegalLayout: optional `operator` prop + ordered-list styling
