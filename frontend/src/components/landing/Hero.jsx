@@ -202,7 +202,7 @@ export default function Hero() {
               className="font-body text-base md:text-lg text-stone-600 leading-relaxed max-w-xl mb-8"
             >
               No more &ldquo;is this still available?&rdquo; No more drives across town
-              for nothing. The buyer&rsquo;s already put down a deposit &mdash; so they actually show up.
+              for nothing. The buyer already put down a deposit &mdash; so they actually show up.
             </p>
 
             {/* App Store Buttons */}
